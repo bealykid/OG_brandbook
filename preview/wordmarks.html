@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wordmark exploration — Openly Gray</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .nav-back { font-family: var(--og-mono); font-size: var(--og-fs-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); text-decoration: none; }
+  .nav-back:hover { color: var(--og-ink); }
+
+  .mark-grid { display: grid; gap: var(--og-s-6); margin-top: var(--og-s-6); }
+
+  .mark-card { border: var(--og-hairline); background: var(--og-paper); }
+  .mark-stage {
+    padding: var(--og-s-9) var(--og-s-7);
+    background: var(--og-paper);
+    display: flex; align-items: center; justify-content: center;
+    min-height: 280px;
+  }
+  .mark-stage.dark { background: var(--og-ink); }
+  .mark-stage.sage { background: var(--og-sage); }
+  .mark-meta {
+    padding: var(--og-s-5) var(--og-s-6);
+    border-top: var(--og-hairline);
+    display: grid; grid-template-columns: auto 1fr auto; gap: var(--og-s-5); align-items: baseline;
+    background: var(--og-paper-deep);
+  }
+  .mark-meta .id { font-family: var(--og-mono); font-size: 13px; color: var(--og-sage-deep); letter-spacing: 0.06em; text-transform: uppercase; }
+  .mark-meta h3 { font-family: var(--og-display); font-weight: 700; font-size: 20px; margin: 0; }
+  .mark-meta .tag { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); }
+  .mark-notes { padding: var(--og-s-5) var(--og-s-6); border-top: var(--og-hairline); }
+  .mark-notes p { margin: 0; font-family: var(--og-display); font-size: 16px; color: var(--og-ink-soft); line-height: 1.5; max-width: 70ch; }
+
+  /* Mark 01: Direct typographic */
+  .mark-direct {
+    font-family: var(--og-display);
+    font-weight: 900;
+    font-size: 88px;
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+    color: var(--og-ink);
+  }
+  .mark-direct em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--og-sage-deep);
+  }
+
+  /* Mark 02: Stacked, with rule */
+  .mark-stacked {
+    font-family: var(--og-display);
+    line-height: 0.92;
+    letter-spacing: -0.04em;
+    text-align: left;
+  }
+  .mark-stacked .openly { font-weight: 300; font-style: italic; font-size: 56px; color: var(--og-sage); display: block; }
+  .mark-stacked .gray { font-weight: 900; font-size: 96px; color: var(--og-ink); display: block; }
+  .mark-stacked .rule { display: block; width: 64px; height: 2px; background: var(--og-clay); margin-top: var(--og-s-3); }
+
+  /* Mark 03: Inline editorial slug */
+  .mark-slug {
+    font-family: var(--og-display);
+    display: inline-flex; align-items: baseline; gap: 14px;
+    padding: 12px 0;
+    border-top: 2px solid var(--og-ink);
+    border-bottom: 1px solid var(--og-bone);
+  }
+  .mark-slug .o { font-weight: 900; font-size: 64px; letter-spacing: -0.035em; color: var(--og-ink); }
+  .mark-slug .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--og-sage); }
+  .mark-slug .g { font-weight: 300; font-style: italic; font-size: 64px; letter-spacing: -0.025em; color: var(--og-ink); }
+  .mark-slug .meta { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--og-ink-mute); align-self: center; margin-left: var(--og-s-4); }
+
+  /* On dark variants */
+  .mark-stage.dark .mark-direct { color: var(--og-paper); }
+  .mark-stage.dark .mark-direct em { color: var(--og-sage); }
+
+  .lockup-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .lockup-row > div { padding: var(--og-s-7); display: flex; align-items: center; justify-content: center; min-height: 200px; }
+  .lockup-row > div + div { border-left: var(--og-hairline); }
+  .lockup-row .dark { background: var(--og-ink); }
+  .lockup-row .small .mark-direct { font-size: 36px; }
+  .lockup-row .small .mark-direct em { font-size: 36px; }
+
+  .recommend {
+    background: var(--og-sage-paper);
+    border-left: 4px solid var(--og-sage);
+    padding: var(--og-s-6) var(--og-s-7);
+    margin-top: var(--og-s-7);
+  }
+  .recommend p { margin: 0; font-family: var(--og-display); font-size: 17px; line-height: 1.55; max-width: 60ch; }
+  .recommend strong { color: var(--og-sage-deep); }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <a href="index.html" class="nav-back">← Brand Book</a>
+      <span class="right"><span>07 / Wordmark exploration</span><span class="dot">●</span><span>v0.1</span></span>
+    </div>
+
+    <h1 class="preview-title">Three directions for the wordmark.</h1>
+    <p class="preview-lede">
+      All three use Red Hat Display already specified for the system. None introduce a custom letter or hand-drawn glyph. The brand is a publication, not a logo, so the wordmark stays restrained. Pick one. Build out the rest of the system around it.
+    </p>
+
+    <div class="mark-grid">
+
+      <div class="mark-card">
+        <div class="mark-stage">
+          <div class="mark-direct">openly <em>gray</em></div>
+        </div>
+        <div class="mark-meta">
+          <span class="id">01</span>
+          <h3>Direct</h3>
+          <span class="tag">Inline · single-line · sage italic</span>
+        </div>
+        <div class="mark-notes">
+          <p>The name set inline. "Openly" carries the weight in display black. "Gray" sits in italic light, sage. The contrast in weight and color is the entire idea: openly is a behavior, gray is the truth being named.</p>
+        </div>
+        <div class="lockup-row">
+          <div class="dark"><div class="mark-direct" style="font-size:48px;color:var(--og-paper);">openly <em style="color:var(--og-sage);font-size:48px;">gray</em></div></div>
+          <div class="small"><div class="mark-direct">openly <em>gray</em></div></div>
+        </div>
+      </div>
+
+      <div class="mark-card">
+        <div class="mark-stage">
+          <div class="mark-stacked">
+            <span class="openly">openly</span>
+            <span class="gray">Gray.</span>
+            <span class="rule"></span>
+          </div>
+        </div>
+        <div class="mark-meta">
+          <span class="id">02</span>
+          <h3>Stacked</h3>
+          <span class="tag">Two-line · clay accent rule · masthead-style</span>
+        </div>
+        <div class="mark-notes">
+          <p>Reads like the masthead of a magazine. "openly" lowercase italic in sage above, "Gray." in display black with a terminal period below, anchored by a 64px clay rule. Best for editorial covers, the assessment landing page, and the pitch deck title slide.</p>
+        </div>
+      </div>
+
+      <div class="mark-card">
+        <div class="mark-stage">
+          <div class="mark-slug">
+            <span class="o">O</span>
+            <span class="dot"></span>
+            <span class="g">G</span>
+            <span class="meta">Openly Gray · Est. 2025</span>
+          </div>
+        </div>
+        <div class="mark-meta">
+          <span class="id">03</span>
+          <h3>Editorial slug</h3>
+          <span class="tag">Monogram · for chrome and footers</span>
+        </div>
+        <div class="mark-notes">
+          <p>O · G with a sage interpunct. Reserved for places where the full wordmark is too much: footers, favicons, watermark on charts, page-number gutters in the brand book. Always paired with the long form somewhere else on the same surface.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="recommend">
+      <p><strong>Recommendation.</strong> Direction 01 is the wordmark. Direction 02 is its masthead variant for editorial moments. Direction 03 is the monogram for chrome. Treat them as one system, not three options to keep alive in parallel.</p>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Wordmark rules</p>
+      <div class="spec-row"><span class="spec-key">Clearspace</span><span class="spec-val">Minimum clearspace equal to the cap-height of "G" on all sides. Never crop the wordmark to fit a container.</span></div>
+      <div class="spec-row"><span class="spec-key">Minimum size</span><span class="spec-val">120px wide on screen, 24mm wide in print. Below that, use the monogram.</span></div>
+      <div class="spec-row"><span class="spec-key">Color</span><span class="spec-val">Ink + Sage on Paper. Paper + Sage on Ink. Paper + Paper-90% on Sage. Never on photography. Never on gradients.</span></div>
+      <div class="spec-row"><span class="spec-key">Forbidden</span><span class="spec-val">Outlining the type. Adding a tagline lockup. Stretching the proportions. Replacing "gray" with a color word ("openly green" was floated. The answer is no).</span></div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Typography — Openly Gray</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .nav-back { font-family: var(--og-mono); font-size: var(--og-fs-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); text-decoration: none; }
+  .nav-back:hover { color: var(--og-ink); }
+
+  .specimen { padding: var(--og-s-6) 0; border-bottom: var(--og-hairline); }
+  .specimen-meta { display: flex; gap: var(--og-s-5); font-family: var(--og-mono); font-size: var(--og-fs-mono); color: var(--og-ink-mute); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--og-s-3); }
+  .specimen-meta span:first-child { color: var(--og-sage-deep); }
+
+  .display-xl { font-family: var(--og-display); font-weight: 900; font-size: clamp(72px, 11vw, 144px); line-height: 0.92; letter-spacing: -0.04em; margin: 0; }
+  .display-xl em { font-style: italic; font-weight: 300; color: var(--og-sage); }
+
+  .h1 { font-family: var(--og-display); font-weight: 900; font-size: 64px; line-height: 1.04; letter-spacing: -0.025em; margin: 0; }
+  .h2 { font-family: var(--og-display); font-weight: 700; font-size: 44px; line-height: 1.08; letter-spacing: -0.02em; margin: 0; }
+  .h3 { font-family: var(--og-display); font-weight: 700; font-size: 32px; line-height: 1.15; letter-spacing: -0.015em; margin: 0; }
+  .h4 { font-family: var(--og-display); font-weight: 500; font-size: 24px; line-height: 1.25; letter-spacing: -0.01em; margin: 0; }
+  .lede { font-family: var(--og-display); font-weight: 300; font-size: 21px; line-height: 1.45; max-width: 50ch; margin: 0; }
+  .body { font-family: var(--og-display); font-weight: 400; font-size: 17px; line-height: 1.55; max-width: 65ch; margin: 0; }
+  .caption { font-family: var(--og-mono); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--og-ink-mute); margin: 0; }
+
+  .weights { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--og-s-5); padding: var(--og-s-6) 0; }
+  .weight-cell { background: var(--og-paper-deep); padding: var(--og-s-5); border: var(--og-hairline); }
+  .weight-cell .glyph { font-family: var(--og-display); font-size: 88px; line-height: 1; letter-spacing: -0.04em; margin: 0 0 var(--og-s-3); }
+  .weight-cell .label { font-family: var(--og-mono); font-size: 12px; color: var(--og-ink-mute); text-transform: uppercase; letter-spacing: 0.06em; }
+  .weight-cell .name { font-family: var(--og-display); font-weight: 500; font-size: 14px; color: var(--og-ink); margin-top: 2px; }
+
+  .floor-card { background: var(--og-sage-paper); border-left: 4px solid var(--og-sage); padding: var(--og-s-6); margin: var(--og-s-7) 0 0; }
+  .floor-card h4 { font-family: var(--og-display); font-weight: 700; font-size: 24px; margin: 0 0 var(--og-s-3); }
+  .floor-card p { font-family: var(--og-display); font-weight: 400; font-size: 17px; line-height: 1.55; color: var(--og-ink); margin: 0; max-width: 60ch; }
+  .floor-card .small { font-family: var(--og-display); font-size: 14px; color: var(--og-ink-mute); margin-top: var(--og-s-3); }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <a href="index.html" class="nav-back">← Brand Book</a>
+      <span class="right"><span>01 / Typography</span><span class="dot">●</span><span>v0.1</span></span>
+    </div>
+
+    <h1 class="preview-title">Red Hat Display, <span style="font-weight:300;font-style:italic;color:var(--og-sage);">locked.</span></h1>
+    <p class="preview-lede">
+      One typeface. The contrast happens between weights, not between families. Heavy is the headline voice. Light italic is the second thought. Body sits at 17px, never lower, because the audience has earned the right to read without squinting.
+    </p>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>Display</span><span>Red Hat Display Black 900 / -4% tracking / 0.92 leading</span></div>
+      <p class="display-xl">Aging is not <em>decline.</em><br>It is prioritization.</p>
+    </section>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>H1 — Section opener</span><span>Black 900 / 64 / -2.5%</span></div>
+      <p class="h1">Accidental revenue is the biggest risk most brands don't know they have.</p>
+    </section>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>H2 — Article headline</span><span>Bold 700 / 44 / -2%</span></div>
+      <p class="h2">Why brands quietly lose their most valuable customers.</p>
+    </section>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>H3 — Card title</span><span>Bold 700 / 32 / -1.5%</span></div>
+      <p class="h3">Strong, but leaving growth on the table.</p>
+    </section>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>H4 — Eyebrow head</span><span>Medium 500 / 24 / -1%</span></div>
+      <p class="h4">The blind spot is structural, not malicious.</p>
+    </section>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>Lede — Sub-head paragraph</span><span>Light 300 / 21 / 1.45</span></div>
+      <p class="lede">In most major consumer categories, people over 50 drive 35 to 65 percent of category revenue. Yet brands allocate roughly 5 percent of their strategic attention to this demographic.</p>
+    </section>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>Body — 17px floor</span><span>Regular 400 / 17 / 1.55</span></div>
+      <p class="body">When 50+ consumers generate significant revenue for a brand that never designed for them, that revenue is undefended. Competitors who do design for this cohort will take it. Demographic shifts will erode it. And the brand won't see it coming because they never measured it in the first place.</p>
+    </section>
+
+    <section class="specimen">
+      <div class="specimen-meta"><span>Caption / metadata</span><span>JetBrains Mono Regular / 13 / 0.06em / uppercase</span></div>
+      <p class="caption">SOURCE: AARP, 2025 / SECTION 4A.7 / EXPOSURE FLAG: HIGH</p>
+    </section>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Weight scale</p>
+      <div class="weights">
+        <div class="weight-cell"><p class="glyph" style="font-weight:300;">Aa</p><div class="label">300</div><div class="name">Light</div></div>
+        <div class="weight-cell"><p class="glyph" style="font-weight:400;">Aa</p><div class="label">400</div><div class="name">Regular</div></div>
+        <div class="weight-cell"><p class="glyph" style="font-weight:500;">Aa</p><div class="label">500</div><div class="name">Medium</div></div>
+        <div class="weight-cell"><p class="glyph" style="font-weight:700;">Aa</p><div class="label">700</div><div class="name">Bold</div></div>
+        <div class="weight-cell"><p class="glyph" style="font-weight:900;">Aa</p><div class="label">900</div><div class="name">Black</div></div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Rules</p>
+      <div class="spec-row"><span class="spec-key">Body floor</span><span class="spec-val">17px / 1.0625rem. Never below 16pt. The audience over 50 has earned readable copy.</span></div>
+      <div class="spec-row"><span class="spec-key">Display tracking</span><span class="spec-val">-2.5% to -4% on weights 700+. Adds editorial confidence without breaking word shapes.</span></div>
+      <div class="spec-row"><span class="spec-key">Italic usage</span><span class="spec-val">Light italic only. Reserved for the second-thought clause inside a heavy headline. Never for emphasis inside body.</span></div>
+      <div class="spec-row"><span class="spec-key">Mono</span><span class="spec-val">JetBrains Mono. Limited to timestamps, IDs, section codes, technical metadata. Not body, not headlines.</span></div>
+      <div class="spec-row"><span class="spec-key">Forbidden</span><span class="spec-val">Inter, Roboto, Helvetica fallback unless Red Hat Display fails to load. Mixed type families. ALL CAPS body. Em dashes anywhere.</span></div>
+    </div>
+
+    <div class="floor-card">
+      <h4>The 16pt rule, in plain language</h4>
+      <p>If a 58-year-old has to lean toward the screen to read it, the design failed. Every body block in every artifact, on every device, should set 16pt or larger. This is the floor. It is not aspirational. It is the table stakes.</p>
+      <p class="small">Anchored in: GrayBrain &middot; ICP / Decision Making, May 2026 accessibility flag.</p>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

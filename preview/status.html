@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Status taxonomy — Openly Gray</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .nav-back { font-family: var(--og-mono); font-size: var(--og-fs-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); text-decoration: none; }
+  .nav-back:hover { color: var(--og-ink); }
+  .ladder { display: grid; gap: 0; margin-top: var(--og-s-5); border: var(--og-hairline); }
+  .rung { display: grid; grid-template-columns: 56px 1.1fr 2fr 1fr; gap: 0; align-items: stretch; border-bottom: var(--og-hairline); }
+  .rung:last-child { border-bottom: 0; }
+  .rung .num { padding: var(--og-s-5); display: flex; align-items: center; justify-content: center; font-family: var(--og-mono); font-size: 18px; color: #fff; font-weight: 600; letter-spacing: 0.04em; }
+  .rung .name { padding: var(--og-s-5); display: flex; flex-direction: column; justify-content: center; border-right: var(--og-hairline); border-left: var(--og-hairline); background: var(--og-paper-deep); }
+  .rung .desc { padding: var(--og-s-5); font-family: var(--og-display); font-size: 15px; color: var(--og-ink-soft); line-height: 1.5; border-right: var(--og-hairline); }
+  .rung .badge { padding: var(--og-s-5); display: flex; align-items: center; justify-content: center; }
+  .rung .name h3 { font-family: var(--og-display); font-weight: 700; font-size: 22px; margin: 0; letter-spacing: -0.01em; }
+  .rung .name p { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); margin: 4px 0 0; }
+  .chip { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; padding: 6px 12px; border: 1px solid currentColor; }
+
+  .lvl-undef { background: #b85c3a; }
+  .lvl-acc { background: #c47a4f; }
+  .lvl-aware { background: #8a8a7a; }
+  .lvl-act { background: #5b8a72; }
+  .lvl-int { background: #3f6a55; }
+
+  .badge-undef { color: #b85c3a; background: #f9ede5; }
+  .badge-acc { color: #c47a4f; background: #f9ede5; }
+  .badge-aware { color: #4a4a48; background: var(--og-paper-deep); }
+  .badge-act { color: #3f6a55; background: var(--og-sage-paper); }
+  .badge-int { color: #fff; background: #3f6a55; border-color: #3f6a55; }
+
+  .gauge {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+    margin-top: var(--og-s-6);
+  }
+  .gauge .seg { height: 12px; }
+  .gauge .seg.s1 { background: #b85c3a; }
+  .gauge .seg.s2 { background: #c47a4f; }
+  .gauge .seg.s3 { background: #8a8a7a; }
+  .gauge .seg.s4 { background: #5b8a72; }
+  .gauge .seg.s5 { background: #3f6a55; }
+  .gauge-labels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin-top: 8px; }
+  .gauge-labels span { font-family: var(--og-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); }
+
+  .demo-section { margin-top: var(--og-s-7); }
+  .demo-card { padding: var(--og-s-5) var(--og-s-6); background: var(--og-paper-deep); border: var(--og-hairline); border-left: 4px solid var(--og-sage); }
+  .demo-card h4 { font-family: var(--og-display); font-weight: 700; font-size: 18px; margin: 0 0 6px; }
+  .demo-card p { font-family: var(--og-display); font-size: 15px; color: var(--og-ink-soft); margin: 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <a href="index.html" class="nav-back">← Brand Book</a>
+      <span class="right"><span>06 / Status taxonomy</span><span class="dot">●</span><span>v0.1</span></span>
+    </div>
+
+    <h1 class="preview-title">Five rungs of <span style="font-weight:300;font-style:italic;color:var(--og-sage);">Gray Effectiveness.</span></h1>
+    <p class="preview-lede">
+      The product output is a single number on a five-step scale. The visual system uses clay for undefended, deep sage for intentional, and a mute neutral in the middle. No traffic-light red, ever. The audience is being shown where they stand, not warned.
+    </p>
+
+    <div class="gauge">
+      <div class="seg s1"></div><div class="seg s2"></div><div class="seg s3"></div><div class="seg s4"></div><div class="seg s5"></div>
+    </div>
+    <div class="gauge-labels">
+      <span>01 Undefended</span><span>02 Accidental</span><span>03 Aware</span><span>04 Active</span><span>05 Intentional</span>
+    </div>
+
+    <div class="ladder">
+
+      <div class="rung">
+        <div class="num lvl-undef">01</div>
+        <div class="name"><h3>Undefended</h3><p>#B85C3A · Clay</p></div>
+        <div class="desc">Brand has no read on its 50+ revenue, no language for the audience, and no defense against a competitor that does. The exposure is total.</div>
+        <div class="badge"><span class="chip badge-undef">Undefended</span></div>
+      </div>
+
+      <div class="rung">
+        <div class="num lvl-acc">02</div>
+        <div class="name"><h3>Accidental</h3><p>#C47A4F · Clay light</p></div>
+        <div class="desc">Brand has 50+ customers but did not design for them. Revenue is real and unprotected. One product update or competitor move can erase it.</div>
+        <div class="badge"><span class="chip badge-acc">Accidental</span></div>
+      </div>
+
+      <div class="rung">
+        <div class="num lvl-aware">03</div>
+        <div class="name"><h3>Aware</h3><p>#8A8A7A · Mute</p></div>
+        <div class="desc">Leadership knows the audience exists and matters. There is a slide. There is no plan. The middle of the scale, where most brands sit.</div>
+        <div class="badge"><span class="chip badge-aware">Aware</span></div>
+      </div>
+
+      <div class="rung">
+        <div class="num lvl-act">04</div>
+        <div class="name"><h3>Active</h3><p>#5B8A72 · Sage</p></div>
+        <div class="desc">Product, marketing, and service have made deliberate choices for seasoned consumers. The choices may not yet compound, but they are real.</div>
+        <div class="badge"><span class="chip badge-act">Active</span></div>
+      </div>
+
+      <div class="rung">
+        <div class="num lvl-int">05</div>
+        <div class="name"><h3>Intentional</h3><p>#3F6A55 · Sage Deep</p></div>
+        <div class="desc">The audience is named, sized, and built for. The strategy is legible to leadership and to the customer. The brand is the example others reference.</div>
+        <div class="badge"><span class="chip badge-int">Intentional</span></div>
+      </div>
+
+    </div>
+
+    <div class="demo-section">
+      <p class="preview-section-label">Where it surfaces</p>
+      <div style="display:grid;grid-template-columns:1fr;gap:var(--og-s-3);">
+        <div class="demo-card"><h4>Assessment results page</h4><p>Headline: "Your Gray Effectiveness Score: 02 · Accidental." The number is set in the display face at 96px. The chip sits beneath in mono.</p></div>
+        <div class="demo-card"><h4>Category benchmarks</h4><p>Bar chart of competitors plotted on the five-step gauge. Clay end on the left, sage end on the right.</p></div>
+        <div class="demo-card"><h4>Pitch deck</h4><p>One slide showing the prospect's current rung, with the gap to Intentional rendered as the negative space between the chip and the right edge.</p></div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Rules</p>
+      <div class="spec-row"><span class="spec-key">No red</span><span class="spec-val">Undefended uses clay (#B85C3A), not a warning red. The audience is not being scolded.</span></div>
+      <div class="spec-row"><span class="spec-key">No icons</span><span class="spec-val">No checkmarks, no warning triangles, no trophies for "Intentional." The number and the word do the work.</span></div>
+      <div class="spec-row"><span class="spec-key">Order</span><span class="spec-val">Always rendered left-to-right or top-to-bottom in this order. Never reordered for compositional reasons.</span></div>
+      <div class="spec-row"><span class="spec-key">Naming</span><span class="spec-val">Use "Gray Effectiveness Score" on first reference. "GES" only after. Never "GE-Score" or "Effectiveness Index."</span></div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

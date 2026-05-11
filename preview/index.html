@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Openly Gray — Brand Book v0.1</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--og-s-7);
+    padding: var(--og-s-7) 0 var(--og-s-9);
+    border-bottom: var(--og-hairline);
+  }
+  @media (min-width: 900px) {
+    .hero { grid-template-columns: 1.4fr 1fr; align-items: end; }
+  }
+  .hero-title {
+    font-family: var(--og-display);
+    font-weight: var(--og-w-black);
+    font-size: clamp(56px, 9vw, 120px);
+    line-height: 0.96;
+    letter-spacing: -0.035em;
+    margin: 0;
+  }
+  .hero-title .sage { color: var(--og-sage); font-weight: var(--og-w-light); font-style: italic; }
+  .hero-side { font-family: var(--og-display); font-weight: var(--og-w-light); font-size: var(--og-fs-lede); line-height: var(--og-lh-snug); color: var(--og-ink-soft); max-width: 38ch; }
+  .hero-side strong { font-weight: var(--og-w-bold); color: var(--og-ink); }
+  .colophon {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--og-s-6);
+    font-family: var(--og-mono);
+    font-size: var(--og-fs-mono);
+    color: var(--og-ink-mute);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding-top: var(--og-s-6);
+    margin-top: var(--og-s-7);
+    border-top: var(--og-hairline);
+  }
+  .colophon span strong { color: var(--og-ink); font-weight: var(--og-w-medium); }
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .index-grid { margin-top: var(--og-s-6); }
+  .footnote {
+    font-size: var(--og-fs-body);
+    color: var(--og-ink-soft);
+    max-width: 65ch;
+    margin-top: var(--og-s-7);
+    padding-top: var(--og-s-5);
+    border-top: var(--og-hairline);
+  }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <span>Openly Gray / Brand Book</span>
+      <span class="right">
+        <span>v0.1 — May 4, 2026</span>
+        <span class="dot">●</span>
+        <span>For Richard Bell</span>
+      </span>
+    </div>
+
+    <div class="hero">
+      <h1 class="hero-title">A brand for the<br>most overlooked<br>customer in <span class="sage">marketing.</span></h1>
+      <p class="hero-side">
+        Openly Gray is the first agency built around the 50+ consumer.
+        This is the system that holds it together.
+        <br><br>
+        <strong>Sage is the anchor.</strong> Red Hat Display is the voice.
+        Restraint is the rule.
+      </p>
+    </div>
+
+    <section class="preview-section" style="border-top:0;">
+      <p class="preview-section-label">The system</p>
+      <div class="index-grid">
+
+        <a class="index-card" href="typography.html">
+          <span class="num">01</span>
+          <h3>Typography</h3>
+          <p>Red Hat Display, locked. The full weight scale, hierarchy, and 16pt body floor.</p>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="index-card" href="color.html">
+          <span class="num">02</span>
+          <h3>Color</h3>
+          <p>Sage as anchor. Warm paper, deep ink, one clay accent. WCAG AA verified.</p>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="index-card" href="voice.html">
+          <span class="num">03</span>
+          <h3>Voice</h3>
+          <p>Bold, conversational, never condescending. Do/don't, lifted from the language guide.</p>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="index-card" href="illustration.html">
+          <span class="num">04</span>
+          <h3>Illustration</h3>
+          <p>Watercolor as the second voice. What it does, what it never does.</p>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="index-card" href="spacing.html">
+          <span class="num">05</span>
+          <h3>Spacing &amp; rules</h3>
+          <p>4-point grid. Hairlines, not boxes. Radii kept to a near-zero whisper.</p>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="index-card" href="status.html">
+          <span class="num">06</span>
+          <h3>Assessment status</h3>
+          <p>Five band states for Gray Readiness results. Sage to clay, never red.</p>
+          <span class="arrow">→</span>
+        </a>
+
+        <a class="index-card" href="wordmarks.html">
+          <span class="num">07</span>
+          <h3>Wordmarks</h3>
+          <p>Three explorations. Pure type, type + mark, editorial stack.</p>
+          <span class="arrow">→</span>
+        </a>
+
+      </div>
+
+      <p class="footnote">
+        Built in hours, not weeks. The point of this artifact is the tempo it implies.
+        Nothing here was invented. Every word, every claim, every framework comes from
+        the GrayBrain and the team's own meeting transcripts. The system is applied,
+        not imagined.
+      </p>
+    </section>
+
+    <div class="colophon">
+      <span><strong>Typeface</strong> Red Hat Display</span>
+      <span><strong>Anchor</strong> #5b8a72 sage</span>
+      <span><strong>Body floor</strong> 16pt, AA contrast</span>
+      <span><strong>Forbidden</strong> em dashes, glassmorphism, AI sparkle, emoji</span>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

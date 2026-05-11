@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Illustration — Openly Gray</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .nav-back { font-family: var(--og-mono); font-size: var(--og-fs-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); text-decoration: none; }
+  .nav-back:hover { color: var(--og-ink); }
+
+  .placeholders { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--og-s-5); margin-top: var(--og-s-5); }
+  .ill {
+    aspect-ratio: 4 / 3;
+    background:
+      repeating-linear-gradient(45deg, rgba(91,138,114,0.10) 0 12px, rgba(91,138,114,0.04) 12px 24px),
+      var(--og-sage-paper);
+    border: var(--og-hairline);
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    padding: var(--og-s-5);
+    position: relative;
+  }
+  .ill .frame {
+    font-family: var(--og-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--og-sage-deep);
+    background: var(--og-paper);
+    padding: var(--og-s-3) var(--og-s-4);
+    border: 1px solid var(--og-sage);
+    max-width: 240px;
+  }
+  .ill .frame strong { display: block; font-family: var(--og-display); font-weight: 700; font-size: 16px; color: var(--og-ink); letter-spacing: -0.01em; text-transform: none; margin-bottom: 4px; }
+  .ill-cap { font-family: var(--og-display); font-size: 15px; color: var(--og-ink-soft); margin-top: var(--og-s-3); line-height: 1.45; }
+
+  .principle {
+    background: var(--og-sage-paper);
+    border-left: 4px solid var(--og-sage);
+    padding: var(--og-s-6) var(--og-s-7);
+    margin: var(--og-s-7) 0 0;
+  }
+  .principle h3 { font-family: var(--og-display); font-weight: 900; font-size: clamp(28px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 var(--og-s-4); }
+  .principle p { font-family: var(--og-display); font-size: 17px; line-height: 1.55; max-width: 60ch; margin: 0 0 var(--og-s-3); }
+
+  .check { display: grid; grid-template-columns: 1fr 1fr; gap: var(--og-s-5); margin-top: var(--og-s-5); }
+  @media (max-width: 700px) { .check { grid-template-columns: 1fr; } }
+  .check-col { padding: var(--og-s-5) var(--og-s-6); border: var(--og-hairline); background: var(--og-paper-deep); }
+  .check-col h4 { font-family: var(--og-display); font-weight: 700; font-size: 20px; margin: 0 0 var(--og-s-3); }
+  .check-col.do h4 { color: var(--og-sage-deep); }
+  .check-col.dont h4 { color: var(--og-clay); }
+  .check-col ul { margin: 0; padding-left: var(--og-s-5); }
+  .check-col li { font-family: var(--og-display); font-size: 16px; line-height: 1.55; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <a href="index.html" class="nav-back">← Brand Book</a>
+      <span class="right"><span>04 / Illustration</span><span class="dot">●</span><span>v0.1</span></span>
+    </div>
+
+    <h1 class="preview-title">Watercolor is the <span style="font-weight:300;font-style:italic;color:var(--og-sage);">second voice.</span></h1>
+    <p class="preview-lede">
+      Where Red Hat Display delivers the directness, illustration delivers the warmth. Loose watercolor objects against paper. Quiet metaphors, never literal portraits of older people. The audience is referenced through what they see, not how they look.
+    </p>
+
+    <div class="principle">
+      <h3>One rule. No people.</h3>
+      <p>Stock photography of gray-haired models is the cliché Openly Gray was built to refuse. Illustrations stay metaphorical: a door, a compass, a target with an arrow, a path through hills. Objects that signal experience, intention, and choice. Never a face.</p>
+      <p style="font-family:var(--og-mono); font-size:13px; color:var(--og-ink-mute); text-transform:uppercase; letter-spacing:0.06em; margin-top: var(--og-s-4);">Reference: Richard's Apr 21 visual brief / OG Team meeting Apr 29</p>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Proposed metaphor brief — V1 shortlist</p>
+      <div class="placeholders">
+        <div>
+          <div class="ill"><div class="frame"><strong>Door, ajar</strong>Gray Readiness · the threshold</div></div>
+          <p class="ill-cap">For brands not yet intentional. The door is open. The path beyond is visible but not yet walked.</p>
+        </div>
+        <div>
+          <div class="ill"><div class="frame"><strong>Target with arrow</strong>Gray Effectiveness · already in market</div></div>
+          <p class="ill-cap">For brands already serving 50+. The arrow is in the target, but is it the right target? Sage ribbon path.</p>
+        </div>
+        <div>
+          <div class="ill"><div class="frame"><strong>Stopwatch</strong>Time, attention, prioritization</div></div>
+          <p class="ill-cap">For articles on quiet withdrawal and patience. Antique brass against sage wash.</p>
+        </div>
+        <div>
+          <div class="ill"><div class="frame"><strong>Compass</strong>Direction, the assignment</div></div>
+          <p class="ill-cap">For strategy documents. The Gray Scale as an instrument for orienting, not classifying.</p>
+        </div>
+        <div>
+          <div class="ill"><div class="frame"><strong>Hills with path</strong>The 40-year life stage</div></div>
+          <p class="ill-cap">For long-form thought leadership. Distance, terrain, perspective.</p>
+        </div>
+        <div>
+          <div class="ill"><div class="frame"><strong>Hand-drawn rule</strong>Quiet division</div></div>
+          <p class="ill-cap">A single watercolor brushstroke as a section divider. Used between major editorial sections.</p>
+        </div>
+      </div>
+      <p style="font-family:var(--og-display); font-size:15px; color:var(--og-ink-soft); margin-top: var(--og-s-5); max-width: 65ch;">
+        These six are the V1 shortlist, not finished art. We are asking Richard to bless the direction, not the execution. V1 commissions a single illustrator to produce all six with consistent paper texture, brush feel, and palette (sage, paper, ink, with restrained clay highlights). One hand. No stock, no AI without a human pass.
+      </p>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Do / Don't</p>
+      <div class="check">
+        <div class="check-col do">
+          <h4>Do</h4>
+          <ul>
+            <li>Loose watercolor with visible paper grain</li>
+            <li>Objects, terrain, instruments, thresholds</li>
+            <li>Sage and paper as base, clay only as highlight</li>
+            <li>Asymmetric composition with white space</li>
+            <li>Hand-drawn pencil outlines under the wash</li>
+            <li>Match scale to surrounding type, never bigger</li>
+          </ul>
+        </div>
+        <div class="check-col dont">
+          <h4>Don't</h4>
+          <ul>
+            <li>Photographs of older people, smiling or otherwise</li>
+            <li>Geometric vector "abstract shapes" packs</li>
+            <li>Glowing orbs, neural-network art, AI-sparkle motifs</li>
+            <li>3D renders, isometric icons, gradient meshes</li>
+            <li>Cartoon mascots or character illustration</li>
+            <li>Drop shadows or glassmorphism on artwork</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Production notes</p>
+      <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Real watercolor, scanned at 600dpi. Or AI-watercolor that has been retouched by a human hand. Tells of either need to be removed.</span></div>
+      <div class="spec-row"><span class="spec-key">Palette</span><span class="spec-val">Sage washes, ink line work, paper bleed. Clay used once per illustration, never twice.</span></div>
+      <div class="spec-row"><span class="spec-key">Format</span><span class="spec-val">PNG with paper-matched background, or transparent PNG to layer on the OG paper color. SVG only when geometry is intentional (rules, frames).</span></div>
+      <div class="spec-row"><span class="spec-key">Sizing</span><span class="spec-val">Hero illustrations max 720px wide. Inline marks max 88px. Never full-bleed.</span></div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

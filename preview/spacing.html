@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Spacing — Openly Gray</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .nav-back { font-family: var(--og-mono); font-size: var(--og-fs-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); text-decoration: none; }
+  .nav-back:hover { color: var(--og-ink); }
+  .scale { display: grid; gap: var(--og-s-3); margin-top: var(--og-s-5); }
+  .step { display: grid; grid-template-columns: 90px 80px 1fr; gap: var(--og-s-4); align-items: center; padding: var(--og-s-2) 0; border-bottom: var(--og-hairline); }
+  .step .token { font-family: var(--og-mono); font-size: 13px; color: var(--og-sage-deep); letter-spacing: 0.04em; }
+  .step .px { font-family: var(--og-mono); font-size: 13px; color: var(--og-ink-mute); }
+  .step .bar { height: 16px; background: var(--og-sage); }
+  .radii { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--og-s-4); margin-top: var(--og-s-5); }
+  .r-card { background: var(--og-paper-deep); border: var(--og-hairline); padding: var(--og-s-5); text-align: center; }
+  .r-shape { width: 80px; height: 80px; background: var(--og-sage); margin: 0 auto var(--og-s-3); }
+  .r-name { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); }
+  .r-val { font-family: var(--og-display); font-weight: 700; font-size: 18px; }
+
+  .rules-demo { display: grid; gap: var(--og-s-5); margin-top: var(--og-s-5); }
+  .rd { padding: var(--og-s-5); background: var(--og-paper-deep); border: var(--og-hairline); }
+  .rd .label { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); margin: 0 0 var(--og-s-3); }
+  .rd .h { font-family: var(--og-display); font-weight: 700; font-size: 22px; margin: 0; }
+  .rd .b { font-family: var(--og-display); font-size: 16px; color: var(--og-ink-soft); margin: 6px 0 0; max-width: 60ch; }
+  .hairline { border-top: var(--og-hairline); padding-top: var(--og-s-3); margin-top: var(--og-s-3); }
+  .hairline-ink { border-top: 1px solid var(--og-ink); padding-top: var(--og-s-3); margin-top: var(--og-s-3); }
+  .hairline-sage { border-top: 2px solid var(--og-sage); padding-top: var(--og-s-3); margin-top: var(--og-s-3); }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <a href="index.html" class="nav-back">← Brand Book</a>
+      <span class="right"><span>05 / Spacing &amp; rules</span><span class="dot">●</span><span>v0.1</span></span>
+    </div>
+
+    <h1 class="preview-title">Hairlines, <span style="font-weight:300;font-style:italic;color:var(--og-sage);">not boxes.</span></h1>
+    <p class="preview-lede">
+      A 4-point grid. Generous negative space. Division comes from a single bone-colored line, not from a card with a shadow. Radii kept to a near-zero whisper. The system trusts the type and the white space to do the structural work.
+    </p>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Spacing scale — 4pt base</p>
+      <div class="scale">
+        <div class="step"><span class="token">--og-s-1</span><span class="px">4 px</span><span class="bar" style="width:4px;"></span></div>
+        <div class="step"><span class="token">--og-s-2</span><span class="px">8 px</span><span class="bar" style="width:8px;"></span></div>
+        <div class="step"><span class="token">--og-s-3</span><span class="px">12 px</span><span class="bar" style="width:12px;"></span></div>
+        <div class="step"><span class="token">--og-s-4</span><span class="px">16 px</span><span class="bar" style="width:16px;"></span></div>
+        <div class="step"><span class="token">--og-s-5</span><span class="px">24 px</span><span class="bar" style="width:24px;"></span></div>
+        <div class="step"><span class="token">--og-s-6</span><span class="px">32 px</span><span class="bar" style="width:32px;"></span></div>
+        <div class="step"><span class="token">--og-s-7</span><span class="px">48 px</span><span class="bar" style="width:48px;"></span></div>
+        <div class="step"><span class="token">--og-s-8</span><span class="px">64 px</span><span class="bar" style="width:64px;"></span></div>
+        <div class="step"><span class="token">--og-s-9</span><span class="px">96 px</span><span class="bar" style="width:96px;"></span></div>
+        <div class="step"><span class="token">--og-s-10</span><span class="px">128 px</span><span class="bar" style="width:128px;"></span></div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Radii — kept restrained</p>
+      <div class="radii">
+        <div class="r-card"><div class="r-shape" style="border-radius:0;"></div><p class="r-name">--og-r-0</p><p class="r-val">0px · default</p></div>
+        <div class="r-card"><div class="r-shape" style="border-radius:2px;"></div><p class="r-name">--og-r-1</p><p class="r-val">2px · cards</p></div>
+        <div class="r-card"><div class="r-shape" style="border-radius:4px;"></div><p class="r-name">--og-r-2</p><p class="r-val">4px · inputs</p></div>
+        <div class="r-card"><div class="r-shape" style="border-radius:999px;"></div><p class="r-name">--og-r-pill</p><p class="r-val">pill · CTAs only</p></div>
+      </div>
+      <p style="font-family:var(--og-display); font-size:15px; color:var(--og-ink-soft); margin-top: var(--og-s-5); max-width: 65ch;">
+        The pill radius lives on one element: the primary CTA button. Everywhere else the system stays sharp. Default to 0. The visual rhythm comes from spacing, not curvature.
+      </p>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Rules — three lines, three jobs</p>
+      <div class="rules-demo">
+        <div class="rd">
+          <p class="label">Bone hairline · 1px · #DDD6C6</p>
+          <p class="h">For default division</p>
+          <p class="b">Between specimen rows, table rows, secondary sections. The line that lets two ideas sit next to each other without competing.</p>
+          <div class="hairline">
+            <p class="b" style="margin:0;">Next idea, separated quietly.</p>
+          </div>
+        </div>
+        <div class="rd">
+          <p class="label">Ink hairline · 1px · #1A1A1A</p>
+          <p class="h">For statement division</p>
+          <p class="b">Section opener under an editorial headline. The page is being broken into chapters, on purpose.</p>
+          <div class="hairline-ink">
+            <p class="b" style="margin:0;">A chapter begins.</p>
+          </div>
+        </div>
+        <div class="rd">
+          <p class="label">Sage rule · 2px · #5B8A72</p>
+          <p class="h">For the moment that matters</p>
+          <p class="b">Reserved. Pull-quotes, the start of the assessment, the result page divider. Used once per page, never as decoration.</p>
+          <div class="hairline-sage">
+            <p class="b" style="margin:0;color:var(--og-ink);">The line that signals: this is the part to read.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Layout</p>
+      <div class="spec-row"><span class="spec-key">Container</span><span class="spec-val">1180px max for editorial pages. 760px for prose. 640px for the assessment question column.</span></div>
+      <div class="spec-row"><span class="spec-key">Page padding</span><span class="spec-val">48px (--og-s-7) on desktop, 24px (--og-s-5) on mobile. Generous gutters.</span></div>
+      <div class="spec-row"><span class="spec-key">Section rhythm</span><span class="spec-val">48px between minor sections (--og-s-7), 96px between chapters (--og-s-9). Avoid 32px and 64px stops, they read as cramped.</span></div>
+      <div class="spec-row"><span class="spec-key">Measure</span><span class="spec-val">65ch maximum for body prose. Headlines balance on text-wrap: balance.</span></div>
+      <div class="spec-row"><span class="spec-key">Forbidden</span><span class="spec-val">Drop shadows, "elevated" cards, bevels, glassmorphism. Multiple overlapping containers. Box-in-box-in-box.</span></div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

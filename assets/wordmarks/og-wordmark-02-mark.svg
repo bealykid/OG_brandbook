@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" role="img" aria-label="Openly Gray wordmark, with sage mark">
+  
+  
+  <g transform="translate(40, 50)">
+    <circle cx="32" cy="32" r="30" fill="none" stroke="#1a1a1a" stroke-width="3"></circle>
+    <line x1="-2" y1="32" x2="66" y2="32" stroke="#5b8a72" stroke-width="6" stroke-linecap="square"></line>
+  </g>
+  <text x="128" y="92" class="heavy">Openly Gray</text>
+  <text x="40" y="138" class="meta">VARIANT 02 / TYPOGRAPHIC + MARK</text>
+</svg>

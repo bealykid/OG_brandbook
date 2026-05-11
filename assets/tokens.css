@@ -1,0 +1,107 @@
+/* Openly Gray brand tokens
+   Source of truth. Other CSS files import this.
+   Built May 4, 2026. Red Hat Display locked. Sage anchor locked. */
+
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* ---------- Color ---------- */
+  /* Anchor */
+  --og-sage: #5b8a72;          /* trust color, not decoration */
+  --og-sage-deep: #3f6a55;     /* hover, links on light */
+  --og-sage-soft: #c9d8cf;     /* tints for fills */
+  --og-sage-paper: #eaf0eb;    /* watery wash background */
+
+  /* Paper + ink */
+  --og-paper: #f6f3ed;         /* warm off-white, primary background */
+  --og-paper-deep: #ece7dc;    /* secondary surface */
+  --og-bone: #ddd6c6;          /* hairline rules */
+  --og-ink: #1a1a1a;           /* body, headlines */
+  --og-ink-soft: #4a4a48;      /* secondary text */
+  --og-ink-mute: #7a7872;      /* tertiary, captions */
+
+  /* One assertive accent. Matches sage chroma; uses warm hue for tension. */
+  --og-clay: #b85c3a;          /* used sparingly: pull-quotes, alerts */
+  --og-clay-soft: #e8c8b8;
+
+  /* Status taxonomy (assessment results) */
+  --og-status-defended: var(--og-sage);
+  --og-status-strong:   #7ea58a;
+  --og-status-aware:    #c9a14a;   /* mustard */
+  --og-status-exposed:  #b85c3a;   /* clay */
+  --og-status-blind:    #6b3a3a;   /* deep clay, never red */
+
+  /* ---------- Type ---------- */
+  --og-display: 'Red Hat Display', system-ui, sans-serif;
+  --og-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Scale (1.250 minor third, 16pt floor as locked) */
+  --og-fs-mono: 13px;
+  --og-fs-cap:  13px;          /* tracked caps eyebrow */
+  --og-fs-body: 17px;          /* >16pt min, accessible for 50+ */
+  --og-fs-lede: 21px;
+  --og-fs-h4:   24px;
+  --og-fs-h3:   32px;
+  --og-fs-h2:   44px;
+  --og-fs-h1:   64px;
+  --og-fs-display: 96px;
+
+  --og-lh-tight: 1.04;
+  --og-lh-snug:  1.18;
+  --og-lh-body:  1.55;
+  --og-lh-loose: 1.7;
+
+  /* Weights actually used. Red Hat Display ranges 300–900. */
+  --og-w-light:    300;
+  --og-w-regular:  400;
+  --og-w-medium:   500;
+  --og-w-bold:     700;
+  --og-w-black:    900;
+
+  /* ---------- Spacing (4pt base) ---------- */
+  --og-s-1: 4px;
+  --og-s-2: 8px;
+  --og-s-3: 12px;
+  --og-s-4: 16px;
+  --og-s-5: 24px;
+  --og-s-6: 32px;
+  --og-s-7: 48px;
+  --og-s-8: 64px;
+  --og-s-9: 96px;
+  --og-s-10: 128px;
+
+  /* Radii. Restrained. Editorial, not bubbly. */
+  --og-r-0: 0px;
+  --og-r-1: 2px;
+  --og-r-2: 4px;
+  --og-r-pill: 999px;
+
+  /* Hairlines */
+  --og-hairline: 1px solid var(--og-bone);
+  --og-hairline-ink: 1px solid var(--og-ink);
+
+  /* Layout */
+  --og-measure: 65ch;          /* prose */
+  --og-container: 1180px;
+  --og-container-narrow: 760px;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+body {
+  margin: 0;
+  background: var(--og-paper);
+  color: var(--og-ink);
+  font-family: var(--og-display);
+  font-size: var(--og-fs-body);
+  line-height: var(--og-lh-body);
+  font-weight: var(--og-w-regular);
+}
+
+a { color: var(--og-sage-deep); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--og-ink); }
+
+::selection { background: var(--og-sage); color: var(--og-paper); }

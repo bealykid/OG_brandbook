@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voice — Openly Gray</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .nav-back { font-family: var(--og-mono); font-size: var(--og-fs-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); text-decoration: none; }
+  .nav-back:hover { color: var(--og-ink); }
+
+  .pull { font-family: var(--og-display); font-weight: 900; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.025em; max-width: 22ch; margin: var(--og-s-7) 0; }
+  .pull em { font-style: italic; font-weight: 300; color: var(--og-clay); }
+
+  .pair { display: grid; grid-template-columns: 1fr; gap: 0; margin: var(--og-s-5) 0; border: var(--og-hairline); }
+  @media (min-width: 760px) { .pair { grid-template-columns: 1fr 1fr; } }
+  .pair > div { padding: var(--og-s-5) var(--og-s-6); }
+  .pair .dont { background: var(--og-paper-deep); border-bottom: var(--og-hairline); }
+  @media (min-width: 760px) { .pair .dont { border-right: var(--og-hairline); border-bottom: 0; } }
+  .pair .label { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 var(--og-s-3); }
+  .pair .dont .label { color: var(--og-clay); }
+  .pair .do .label { color: var(--og-sage-deep); }
+  .pair .copy { font-family: var(--og-display); font-size: 18px; line-height: 1.5; margin: 0; color: var(--og-ink); }
+  .pair .dont .copy { color: var(--og-ink-soft); text-decoration: line-through; text-decoration-color: var(--og-clay); text-decoration-thickness: 1px; }
+
+  .vocab { display: grid; grid-template-columns: 1fr 1fr; gap: var(--og-s-5); margin-top: var(--og-s-5); }
+  @media (max-width: 700px) { .vocab { grid-template-columns: 1fr; } }
+  .vocab-col { background: var(--og-paper-deep); padding: var(--og-s-5) var(--og-s-6); border: var(--og-hairline); }
+  .vocab-col h4 { font-family: var(--og-display); font-weight: 700; font-size: 20px; margin: 0 0 var(--og-s-3); }
+  .vocab-col ul { list-style: none; margin: 0; padding: 0; }
+  .vocab-col li { font-family: var(--og-display); font-size: 16px; line-height: 1.7; padding: 6px 0; border-bottom: 1px dashed var(--og-bone); }
+  .vocab-col li:last-child { border-bottom: 0; }
+  .vocab-col.use h4 { color: var(--og-sage-deep); }
+  .vocab-col.no h4 { color: var(--og-clay); }
+  .vocab-col.no li { text-decoration: line-through; text-decoration-color: var(--og-clay); color: var(--og-ink-soft); }
+
+  .markers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--og-s-3); margin-top: var(--og-s-5); }
+  .marker { padding: var(--og-s-4) var(--og-s-5); background: var(--og-paper-deep); border-left: 3px solid var(--og-sage); }
+  .marker p { margin: 0; font-family: var(--og-display); font-weight: 500; font-size: 16px; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <a href="index.html" class="nav-back">← Brand Book</a>
+      <span class="right"><span>03 / Voice</span><span class="dot">●</span><span>v0.1</span></span>
+    </div>
+
+    <h1 class="preview-title">Bold and conversational. <span style="font-weight:300;font-style:italic;color:var(--og-sage);">Never condescending.</span></h1>
+    <p class="preview-lede">
+      Openly Gray sounds like the sharpest, most confident person in the room talking. Not performing. The audience is smart, busy, and skeptical. We name uncomfortable truths with respect for their intelligence. We assume they have heard every pitch.
+    </p>
+
+    <p class="pull">Closer to <em>"have you heard this one"</em><br>than to "let us help you understand."</p>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Do / Don't — five examples lifted from the language guide</p>
+
+      <div class="pair">
+        <div class="dont">
+          <p class="label">Don't — AI-default</p>
+          <p class="copy">In today's rapidly evolving consumer landscape, brands must unlock the power of the 50+ demographic to drive transformational growth.</p>
+        </div>
+        <div class="do">
+          <p class="label">Do — OG voice</p>
+          <p class="copy">Most brands depend on 50+ revenue they never planned for. We measure that exposure, then we help them defend it.</p>
+        </div>
+      </div>
+
+      <div class="pair">
+        <div class="dont">
+          <p class="label">Don't — clinical</p>
+          <p class="copy">Our solutions empower senior consumers to feel young at heart and engaged with modern brands.</p>
+        </div>
+        <div class="do">
+          <p class="label">Do — OG voice</p>
+          <p class="copy">Aging is not decline. It is prioritization. After 50, people lose patience for things that waste their time. They have earned the right to be selective.</p>
+        </div>
+      </div>
+
+      <div class="pair">
+        <div class="dont">
+          <p class="label">Don't — ad copy</p>
+          <p class="copy">We don't just understand the 50+ market, we redefine it. Where strategy meets storytelling.</p>
+        </div>
+        <div class="do">
+          <p class="label">Do — OG voice</p>
+          <p class="copy">Two consumers the same age may behave nothing alike. Two consumers 20 years apart may share identical motivations. Age bands create the illusion of understanding.</p>
+        </div>
+      </div>
+
+      <div class="pair">
+        <div class="dont">
+          <p class="label">Don't — sweep + hype</p>
+          <p class="copy">Imagine a world where your brand revolutionizes how it speaks to silver-tsunami consumers, leveraging insights to drive synergy across the funnel.</p>
+        </div>
+        <div class="do">
+          <p class="label">Do — OG voice</p>
+          <p class="copy">Your customers over 50 do not leave loudly. They simply stop showing up. The brand never gets the feedback because the customer already decided it wasn't worth the effort.</p>
+        </div>
+      </div>
+
+      <div class="pair">
+        <div class="dont">
+          <p class="label">Don't — false-poetic close</p>
+          <p class="copy">Together, we'll build something extraordinary for the future of aging. Let's connect.</p>
+        </div>
+        <div class="do">
+          <p class="label">Do — OG voice</p>
+          <p class="copy">If you want the audit, take it. If you want the deeper category dive, ask for it. Otherwise, the analysis on this page is yours to keep.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Vocabulary — what we say, what we don't</p>
+      <div class="vocab">
+        <div class="vocab-col use">
+          <h4>Use</h4>
+          <ul>
+            <li>Seasoned consumers</li>
+            <li>Lived experience</li>
+            <li>Accidental revenue</li>
+            <li>Quiet withdrawal</li>
+            <li>Design friction</li>
+            <li>Cultural signals</li>
+            <li>Blind spot</li>
+            <li>Prioritization</li>
+            <li>Undefended (the risk state)</li>
+            <li>Intentional (the goal state)</li>
+          </ul>
+        </div>
+        <div class="vocab-col no">
+          <h4>Never</h4>
+          <ul>
+            <li>Seniors, elderly, aging population</li>
+            <li>Silver tsunami, gray wave</li>
+            <li>Anti-aging</li>
+            <li>Young at heart</li>
+            <li>Tech-challenged, digital immigrants</li>
+            <li>Revolutionary, game-changing</li>
+            <li>Synergy, leverage, circle back</li>
+            <li>Quietly (overused AI adverb)</li>
+            <li>"The unlock"</li>
+            <li>Em dashes (in any output, ever)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Voice markers</p>
+      <div class="markers">
+        <div class="marker"><p>Precision over hyperbole.</p></div>
+        <div class="marker"><p>Reality over aspiration.</p></div>
+        <div class="marker"><p>Actionable insight over theory.</p></div>
+        <div class="marker"><p>Conversational but sophisticated.</p></div>
+        <div class="marker"><p>Data-grounded but never cold.</p></div>
+        <div class="marker"><p>Unflinching honesty, delivered with warmth.</p></div>
+        <div class="marker"><p>Respect for audience intelligence and agency.</p></div>
+        <div class="marker"><p>If a person wouldn't say it at a bar, cut it.</p></div>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Format rules</p>
+      <div class="spec-row"><span class="spec-key">Em dashes</span><span class="spec-val">Banned. Use commas, periods, colons, parentheses, or split into two sentences. The single most reliable AI tell.</span></div>
+      <div class="spec-row"><span class="spec-key">Exclamation points</span><span class="spec-val">None. Marketing-grade enthusiasm reads as desperate to a 58-year-old CMO.</span></div>
+      <div class="spec-row"><span class="spec-key">"Let's"</span><span class="spec-val">Banned. Replace with the actual ask.</span></div>
+      <div class="spec-row"><span class="spec-key">Sentence rhythm</span><span class="spec-val">Vary it. Some short. Some that ramble before they land. Symmetrical bullet structures are an AI tell.</span></div>
+      <div class="spec-row"><span class="spec-key">Specificity</span><span class="spec-val">Name the brand, name the number, name the situation. Generic copy is the opposite of what OG sells.</span></div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

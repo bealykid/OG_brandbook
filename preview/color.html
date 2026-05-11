@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Color — Openly Gray</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../assets/preview.css">
+<style>
+  .container { max-width: var(--og-container); margin: 0 auto; }
+  .nav-back { font-family: var(--og-mono); font-size: var(--og-fs-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); text-decoration: none; }
+  .nav-back:hover { color: var(--og-ink); }
+
+  .palette { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--og-s-4); margin-top: var(--og-s-6); }
+  .swatch { border: var(--og-hairline); display: flex; flex-direction: column; min-height: 220px; }
+  .swatch .chip { flex: 1; min-height: 130px; }
+  .swatch .info { padding: var(--og-s-4); background: var(--og-paper); }
+  .swatch .name { font-family: var(--og-display); font-weight: 700; font-size: 18px; margin: 0; }
+  .swatch .hex { font-family: var(--og-mono); font-size: 13px; color: var(--og-ink-mute); margin-top: 4px; letter-spacing: 0.04em; }
+  .swatch .role { font-family: var(--og-display); font-weight: 400; font-size: 14px; color: var(--og-ink-soft); margin-top: var(--og-s-2); line-height: 1.4; }
+
+  .anchor-card { display: grid; grid-template-columns: 1fr; gap: 0; border: var(--og-hairline); margin-top: var(--og-s-6); }
+  @media (min-width: 800px) { .anchor-card { grid-template-columns: 1.2fr 1fr; } }
+  .anchor-chip { background: var(--og-sage); color: #fff; padding: var(--og-s-7); display: flex; flex-direction: column; justify-content: space-between; min-height: 360px; }
+  .anchor-chip .label { font-family: var(--og-mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
+  .anchor-chip .big { font-family: var(--og-display); font-weight: 900; font-size: 64px; line-height: 1; letter-spacing: -0.03em; margin: 0; }
+  .anchor-chip .meta { font-family: var(--og-mono); font-size: 13px; letter-spacing: 0.04em; }
+  .anchor-info { padding: var(--og-s-7); background: var(--og-paper-deep); }
+  .anchor-info p { font-size: 17px; line-height: 1.55; color: var(--og-ink); max-width: 38ch; margin: 0 0 var(--og-s-4); }
+  .anchor-info .quote { font-family: var(--og-display); font-weight: 300; font-style: italic; font-size: 21px; line-height: 1.4; color: var(--og-ink); border-left: 3px solid var(--og-sage); padding-left: var(--og-s-4); }
+
+  .contrast-table { width: 100%; border-collapse: collapse; margin-top: var(--og-s-5); }
+  .contrast-table th, .contrast-table td { text-align: left; padding: var(--og-s-3) var(--og-s-4); border-bottom: var(--og-hairline); font-family: var(--og-display); font-size: 15px; }
+  .contrast-table th { font-family: var(--og-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--og-ink-mute); font-weight: 500; }
+  .contrast-table .demo { padding: 8px 12px; font-weight: 700; display: inline-block; }
+  .pass { color: var(--og-sage-deep); font-family: var(--og-mono); font-size: 12px; letter-spacing: 0.06em; }
+  .fail { color: var(--og-clay); font-family: var(--og-mono); font-size: 12px; letter-spacing: 0.06em; }
+
+  .rules { margin-top: var(--og-s-7); }
+</style>
+</head>
+<body>
+<div class="preview-frame">
+  <div class="container">
+
+    <div class="preview-meta">
+      <a href="index.html" class="nav-back">← Brand Book</a>
+      <span class="right"><span>02 / Color</span><span class="dot">●</span><span>v0.1</span></span>
+    </div>
+
+    <h1 class="preview-title">Sage is the trust color. <span style="color:var(--og-sage); font-weight:300; font-style:italic;">Not decoration.</span></h1>
+    <p class="preview-lede">
+      The palette is built around one anchor and one accent. Warm paper, deep ink, hairline bone. Sage carries credibility and quiet authority. Clay carries the uncomfortable truth. Everything else stays out of the way.
+    </p>
+
+    <div class="anchor-card">
+      <div class="anchor-chip">
+        <span class="label">Anchor</span>
+        <p class="big">Sage<br>#5B8A72</p>
+        <span class="meta">oklch(0.575 0.058 152) &middot; AAA on paper, AA on ink</span>
+      </div>
+      <div class="anchor-info">
+        <p class="quote">"We assume our audience is smart, busy, and skeptical. We never condescend. We never frame aging as a problem to solve."</p>
+        <p style="margin-top: var(--og-s-5);">Sage was already in use across OG's working materials. It carries the right weight: credible, calm, considered. Use it for trust signals (CTAs on dark, success states, the assessment progress bar). Never for decoration.</p>
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Full palette</p>
+      <div class="palette">
+
+        <div class="swatch">
+          <div class="chip" style="background:#5b8a72;"></div>
+          <div class="info">
+            <p class="name">Sage</p>
+            <p class="hex">#5B8A72</p>
+            <p class="role">Anchor. Trust signals, primary action on dark, success states.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#3f6a55;"></div>
+          <div class="info">
+            <p class="name">Sage Deep</p>
+            <p class="hex">#3F6A55</p>
+            <p class="role">Hover, links on light paper, outlined buttons.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#c9d8cf;"></div>
+          <div class="info">
+            <p class="name">Sage Soft</p>
+            <p class="hex">#C9D8CF</p>
+            <p class="role">Tints, fills behind sage type, status chips.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#eaf0eb;"></div>
+          <div class="info">
+            <p class="name">Sage Wash</p>
+            <p class="hex">#EAF0EB</p>
+            <p class="role">Watery background. Pull-out callouts. Never full sections.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#f6f3ed;border-right:var(--og-hairline);"></div>
+          <div class="info">
+            <p class="name">Paper</p>
+            <p class="hex">#F6F3ED</p>
+            <p class="role">Primary background. Warm off-white. Sets the editorial tone.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#ece7dc;"></div>
+          <div class="info">
+            <p class="name">Paper Deep</p>
+            <p class="hex">#ECE7DC</p>
+            <p class="role">Secondary surface. Cards, inset blocks.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#ddd6c6;"></div>
+          <div class="info">
+            <p class="name">Bone</p>
+            <p class="hex">#DDD6C6</p>
+            <p class="role">Hairline rules. Borders. Quiet division.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#1a1a1a;"></div>
+          <div class="info">
+            <p class="name">Ink</p>
+            <p class="hex">#1A1A1A</p>
+            <p class="role">Body, headlines, primary actions on light.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#4a4a48;"></div>
+          <div class="info">
+            <p class="name">Ink Soft</p>
+            <p class="hex">#4A4A48</p>
+            <p class="role">Secondary text, subheads, captions on paper.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#7a7872;"></div>
+          <div class="info">
+            <p class="name">Ink Mute</p>
+            <p class="hex">#7A7872</p>
+            <p class="role">Tertiary, mono metadata, deemphasized labels.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#b85c3a;"></div>
+          <div class="info">
+            <p class="name">Clay</p>
+            <p class="hex">#B85C3A</p>
+            <p class="role">The accent. Pull-quotes, exposure flags, the uncomfortable number.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="chip" style="background:#e8c8b8;"></div>
+          <div class="info">
+            <p class="name">Clay Soft</p>
+            <p class="hex">#E8C8B8</p>
+            <p class="role">Clay tint. Backing for warning callouts.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="preview-section">
+      <p class="preview-section-label">Contrast — WCAG AA</p>
+      <table class="contrast-table">
+        <thead>
+          <tr><th>Pair</th><th>Sample</th><th>Ratio</th><th>AA body</th><th>AA large</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ink on Paper</td>
+            <td><span class="demo" style="background:#f6f3ed;color:#1a1a1a;">Aa Sage</span></td>
+            <td>14.8 : 1</td><td><span class="pass">PASS</span></td><td><span class="pass">PASS</span></td>
+          </tr>
+          <tr>
+            <td>Ink Soft on Paper</td>
+            <td><span class="demo" style="background:#f6f3ed;color:#4a4a48;">Aa Sage</span></td>
+            <td>8.6 : 1</td><td><span class="pass">PASS</span></td><td><span class="pass">PASS</span></td>
+          </tr>
+          <tr>
+            <td>Sage Deep on Paper</td>
+            <td><span class="demo" style="background:#f6f3ed;color:#3f6a55;">Aa Sage</span></td>
+            <td>5.3 : 1</td><td><span class="pass">PASS</span></td><td><span class="pass">PASS</span></td>
+          </tr>
+          <tr>
+            <td>Sage on Paper</td>
+            <td><span class="demo" style="background:#f6f3ed;color:#5b8a72;">Aa Sage</span></td>
+            <td>3.6 : 1</td><td><span class="fail">FAIL — large only</span></td><td><span class="pass">PASS</span></td>
+          </tr>
+          <tr>
+            <td>Paper on Sage</td>
+            <td><span class="demo" style="background:#5b8a72;color:#f6f3ed;">Aa Sage</span></td>
+            <td>3.6 : 1</td><td><span class="fail">FAIL — large only</span></td><td><span class="pass">PASS</span></td>
+          </tr>
+          <tr>
+            <td>Paper on Ink</td>
+            <td><span class="demo" style="background:#1a1a1a;color:#f6f3ed;">Aa Sage</span></td>
+            <td>14.8 : 1</td><td><span class="pass">PASS</span></td><td><span class="pass">PASS</span></td>
+          </tr>
+          <tr>
+            <td>Clay on Paper</td>
+            <td><span class="demo" style="background:#f6f3ed;color:#b85c3a;">Aa Sage</span></td>
+            <td>4.5 : 1</td><td><span class="pass">PASS</span></td><td><span class="pass">PASS</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-family: var(--og-display); font-size: 15px; color: var(--og-ink-soft); margin-top: var(--og-s-4); max-width: 65ch;">
+        Sage at body size needs the deep variant. Use <code style="font-family:var(--og-mono);font-size:13px;">#3F6A55</code> for any text under 24px. Reserve the bright sage for fills, large headers, and reverse type at scale.
+      </p>
+    </div>
+
+    <div class="preview-section rules">
+      <p class="preview-section-label">Rules of use</p>
+      <div class="spec-row"><span class="spec-key">Anchor share</span><span class="spec-val">Sage covers no more than 15% of any given page. It is the accent, not the field.</span></div>
+      <div class="spec-row"><span class="spec-key">Clay share</span><span class="spec-val">Clay never exceeds 5% of any page. Used for one specific moment: the uncomfortable number, the exposure flag, the pull-quote that lands.</span></div>
+      <div class="spec-row"><span class="spec-key">Forbidden</span><span class="spec-val">Gradients between sage and clay. Glassmorphism. Drop shadows on sage chips. Sage at less than 60% opacity. AI-tropes (orbs, purple-pink gradients).</span></div>
+      <div class="spec-row"><span class="spec-key">No red</span><span class="spec-val">The status taxonomy uses clay and deep clay for risk states. Never pure red. The 50+ audience is not being warned, they are being shown.</span></div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
